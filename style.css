@@ -1,0 +1,40 @@
+*{
+    padding: 0%;
+    margin: 0;
+}
+body{
+    font-family: gill sans Mt;
+    background: rgb(221, 234, 238);
+}
+.logo{
+    text-align: center;
+    padding-top: 60px;
+}
+.our{
+    font-size: 30px;
+}
+.card{
+    text-align: center;
+    padding: 80px 8%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 3fr));
+    width: auto;
+    gap: 30px;
+}
+.box{
+    padding: 20px;
+    background: rgb(221, 234, 238);
+    box-shadow: 10px 15px 15px lightblue;
+    transition: 0.3s;
+    cursor: pointer;
+}
+i{
+    font-size: 40px;
+    color: blueviolet;
+}
+.box:hover{
+    border: 3px solid blueviolet;
+    box-shadow: 10px 15px 15px lightcyan;
+    transform: translateY(10px);
+    cursor: pointer;
+}
